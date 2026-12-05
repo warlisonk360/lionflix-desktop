@@ -4,6 +4,14 @@ Todas as versões publicadas do app desktop do LionFlix.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 e o projeto usa [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [0.2.1] - 2026-12-04
+
+### Alterado
+- **Electron 44.8.0 → 44.12.1**: correção de segurança (mitigação para
+  certificados intermediários comprometidos).
+- **electron-updater 6.8.9 → 6.8.11**.
+- **electron-builder 26.15.3 → 26.18.0**.
+
 ## [0.2.0] - 2026-10-17
 
 ### Adicionado
